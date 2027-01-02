@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:21.1.1@sha256:862209aff748649e600fc995449849739edc9777e28ffd0b24cf37bc4f39e9fd
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.1.1@sha256:b72980a6bfcbbd43aa0c97ee435f68b02f76697ed53b22f87f5d25fa44fad7dc
 
 # Upstream OpenGym release to package. Keep this in sync with the first three
 # parts of the app version in config.yaml (e.g. upstream 1.4.6 -> app 1.4.6.1).
